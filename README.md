@@ -10,6 +10,10 @@
   
 </div>
 
+![TalentSift demo: posting a job, AI screening, scheduling an interview and admin analytics](screenshots/demo.gif)
+
+*Product walkthrough at 3x speed, using fictional demo data.*
+
 ## Introduction
 
 TalentSift is a comprehensive applicant tracking and recruitment platform that revolutionizes the hiring process by intelligently connecting job seekers (candidates) with employers (recruiters). Traditional hiring processes are often bogged down by manual screening, unoptimized job listings, and poor interview preparation. TalentSift solves this by augmenting the traditional job board with AI-driven capabilities.
