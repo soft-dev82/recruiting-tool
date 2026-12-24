@@ -239,20 +239,3 @@ The production environment is decoupled for scalability:
 * **Advanced Analytics Dashboard:** Deeper graphical insights for recruiters (e.g., application funnel drop-offs, average AI screening scores by job).
 * **WebSocket Integration:** Transition from REST polling to WebSockets (Django Channels) for real-time chat and immediate in-app notifications.
 * **Expanded Practice Interviews:** Introduce speech-to-text audio responses for a more realistic interview simulation.
-
-## Team
-
-Built by [Arslan Ahmed](https://github.com/mearslanahmed) (lead developer).
-
-| Role | Name | Contact |
-|------|------|---------|
-| Lead Developer | Arslan Ahmed | arslanahmednaseem@gmail.com |
-| Team Member | Maliha Haider | malihahaider745@gmail.com |
-
----
-
-TalentSift was developed for [**Embinx**](https://embinx.com) - a leading tech company specializing in hardware, software, and advanced embedded systems for IoT and smart technology solutions.
-
-## License
-
-This project is licensed under the MIT License.
