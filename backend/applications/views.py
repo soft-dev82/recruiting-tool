@@ -626,8 +626,8 @@ def schedule_interview(request, application_id):
     end_display_dt = timezone.localtime(end_dt) if timezone.is_aware(end_dt) else end_dt
     end_display = end_display_dt.strftime('%I:%M %p %Z')
     candidate_email = application.candidate.profile.user.email
-    candidate_name = application.candidate.profile.first_name or application.candidate.profile.user.get_full_name() or 'there'
-    company_name = application.job.recruiter.profile.user.get_full_name() or 'TalentSift'
+    candidate_name = application.candidate.profile.first_name or 'there'
+    company_name = application.job.recruiter.company_name or 'TalentSift'
     interview_type_label = (interview_type or 'virtual').strip().title()
     location_text = location.strip() or 'The interview location/link will be shared in your account.'
     subject = f'Interview scheduled for {application.job.job_name}'
